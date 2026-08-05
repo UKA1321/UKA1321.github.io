@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": 2,
+      "template_filename": "产品主图反面.jpg",
+      "smart_layer_name": "产品主图反面",
+      "output_filename": "产品主图反面.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/产品主图反面.jpg",
+      "path": "01_prepare/crop_template_pack/产品主图反面.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 3,
+      "template_filename": "产品主图正面.jpg",
+      "smart_layer_name": "产品主图正面",
+      "output_filename": "产品主图正面.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/产品主图正面.jpg",
+      "path": "01_prepare/crop_template_pack/产品主图正面.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 4,
+      "template_filename": "侧口袋.jpg",
+      "smart_layer_name": "侧口袋",
+      "output_filename": "侧口袋.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/侧口袋.jpg",
+      "path": "01_prepare/crop_template_pack/侧口袋.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 5,
+      "template_filename": "内衬弹力.jpg",
+      "smart_layer_name": "内衬弹力",
+      "output_filename": "内衬弹力.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/内衬弹力.jpg",
+      "path": "01_prepare/crop_template_pack/内衬弹力.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 6,
+      "template_filename": "内衬插袋.jpg",
+      "smart_layer_name": "内衬插袋",
+      "output_filename": "内衬插袋.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/内衬插袋.jpg",
+      "path": "01_prepare/crop_template_pack/内衬插袋.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 7,
+      "template_filename": "内里.jpg",
+      "smart_layer_name": "内里",
+      "output_filename": "内里.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/内里.jpg",
+      "path": "01_prepare/crop_template_pack/内里.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 8,
+      "template_filename": "腰头.jpg",
+      "smart_layer_name": "腰头",
+      "output_filename": "腰头.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/腰头.jpg",
+      "path": "01_prepare/crop_template_pack/腰头.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 9,
+      "template_filename": "面料质感.jpg",
+      "smart_layer_name": "面料质感",
+      "output_filename": "面料质感.jpg",
+      "url": "/storage/jobs/job_9f79739af7/01_prepare/crop_template_pack/面料质感.jpg",
+      "path": "01_prepare/crop_template_pack/面料质感.jpg",
+      "match_status": "pending"
+    }
+  ],
+  "recipe_count": 8,
+  "import_summary": {
+    "mode": "auto_crop_spec",
+    "recipe_count": 8,
+    "warnings": []
+  }
+}

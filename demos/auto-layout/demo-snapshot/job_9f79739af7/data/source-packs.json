@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "1126401479",
+    "local_path": "演示资源/1126401479",
+    "matched_pack_name": "1126401479",
+    "image_count": 11
+  },
+  {
+    "sku": "1126401495",
+    "local_path": "演示资源/1126401495",
+    "matched_pack_name": "1126401495",
+    "image_count": 9
+  },
+  {
+    "sku": "1126401492",
+    "local_path": "演示资源/1126401492",
+    "matched_pack_name": "1126401492",
+    "image_count": 10
+  },
+  {
+    "sku": "1126401500",
+    "local_path": "演示资源/1126401500",
+    "matched_pack_name": "1126401500",
+    "image_count": 11
+  }
+]

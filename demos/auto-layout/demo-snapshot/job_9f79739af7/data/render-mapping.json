@@ -1,0 +1,198 @@
+{
+  "template_id": "demo_psd_template",
+  "input_stage": "cropped",
+  "mapping": [
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1126401479/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1126401479/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1126401479/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬弹力",
+      "source_filename": "1126401479/内衬弹力.jpg",
+      "export_filename": "内衬弹力_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬插袋",
+      "source_filename": "1126401479/内衬插袋.jpg",
+      "export_filename": "内衬插袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内里",
+      "source_filename": "1126401479/内里.png",
+      "export_filename": "内里_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "腰头",
+      "source_filename": "1126401479/腰头.png",
+      "export_filename": "腰头_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "面料质感",
+      "source_filename": "1126401479/面料质感.jpg",
+      "export_filename": "面料质感_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1126401492/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1126401492/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1126401492/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬弹力",
+      "source_filename": "1126401492/内衬弹力.jpg",
+      "export_filename": "内衬弹力_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬插袋",
+      "source_filename": "1126401492/内衬插袋.jpg",
+      "export_filename": "内衬插袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内里",
+      "source_filename": "1126401492/内里.png",
+      "export_filename": "内里_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "腰头",
+      "source_filename": "1126401492/腰头.jpg",
+      "export_filename": "腰头_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "面料质感",
+      "source_filename": "1126401492/面料质感.jpg",
+      "export_filename": "面料质感_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1126401495/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1126401495/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1126401495/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬弹力",
+      "source_filename": "1126401495/内衬弹力.jpg",
+      "export_filename": "内衬弹力_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬插袋",
+      "source_filename": "1126401495/内衬插袋.jpg",
+      "export_filename": "内衬插袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内里",
+      "source_filename": "1126401495/内里.png",
+      "export_filename": "内里_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "腰头",
+      "source_filename": "1126401495/腰头.jpg",
+      "export_filename": "腰头_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "面料质感",
+      "source_filename": "1126401495/面料质感.jpg",
+      "export_filename": "面料质感_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1126401500/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1126401500/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1126401500/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬弹力",
+      "source_filename": "1126401500/内衬弹力.jpg",
+      "export_filename": "内衬弹力_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内衬插袋",
+      "source_filename": "1126401500/内衬插袋.jpg",
+      "export_filename": "内衬插袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "内里",
+      "source_filename": "1126401500/内里.png",
+      "export_filename": "内里_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "腰头",
+      "source_filename": "1126401500/腰头.jpg",
+      "export_filename": "腰头_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "面料质感",
+      "source_filename": "1126401500/面料质感.jpg",
+      "export_filename": "面料质感_render.jpg",
+      "template_profile_id": null
+    }
+  ]
+}

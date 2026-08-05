@@ -1,0 +1,42 @@
+{
+  "template_id": "demo_crop_template",
+  "template_name": "Demo 四图标准素材模板",
+  "slots": [
+    {
+      "slot_id": "hero",
+      "slot_name": "主图",
+      "required_image_type": "front_product",
+      "output_width": 1200,
+      "output_height": 1200,
+      "output_filename": "01_hero.jpg",
+      "psd_layer_name": "SO_HERO"
+    },
+    {
+      "slot_id": "detail",
+      "slot_name": "细节图",
+      "required_image_type": "detail_product",
+      "output_width": 1200,
+      "output_height": 1200,
+      "output_filename": "02_detail.jpg",
+      "psd_layer_name": "SO_DETAIL"
+    },
+    {
+      "slot_id": "side",
+      "slot_name": "侧面图",
+      "required_image_type": "side_product",
+      "output_width": 1200,
+      "output_height": 1200,
+      "output_filename": "03_side.jpg",
+      "psd_layer_name": "SO_SIDE"
+    },
+    {
+      "slot_id": "scene",
+      "slot_name": "场景图",
+      "required_image_type": "scene_product",
+      "output_width": 1200,
+      "output_height": 1200,
+      "output_filename": "04_scene.jpg",
+      "psd_layer_name": "SO_SCENE"
+    }
+  ]
+}
