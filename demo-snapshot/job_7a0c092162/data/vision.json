@@ -1,0 +1,3138 @@
+{
+  "engine": "Seed2.1ProProductionAdapter",
+  "summary": "视觉适配器输出；每个款号独立执行，最终映射与状态由统一 Finalizer 提交。",
+  "templates": [
+    {
+      "template_filename": "产品主图二合一正面.jpg",
+      "templateRole": "hero",
+      "templateSlot": "front_main",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 1600,
+      "height": 1600,
+      "canvas_ratio": 1.0,
+      "subject_bbox": [
+        0.04,
+        0.075,
+        0.9225,
+        0.773125
+      ],
+      "subject_bbox_method": "visible_color",
+      "subject_position": {
+        "x": 0.50125,
+        "y": 0.4615625
+      },
+      "subject_ratio": 0.7132078125,
+      "background_color": [
+        255,
+        255,
+        255
+      ],
+      "analysis_mode": "local_heuristic",
+      "output_filename": "产品主图二合一正面.jpg",
+      "template_path": "01_prepare/crop_template_pack/产品主图二合一正面.jpg",
+      "template_url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图二合一正面.jpg",
+      "smart_layer_name": "产品主图二合一正面",
+      "task_crop_spec": null
+    },
+    {
+      "template_filename": "产品主图反面.jpg",
+      "templateRole": "hero",
+      "templateSlot": "back_main",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 1600,
+      "height": 1600,
+      "canvas_ratio": 1.0,
+      "subject_bbox": [
+        0.040625,
+        0.0825,
+        0.916875,
+        0.804375
+      ],
+      "subject_bbox_method": "visible_color",
+      "subject_position": {
+        "x": 0.4990625,
+        "y": 0.4846875
+      },
+      "subject_ratio": 0.737511328125,
+      "background_color": [
+        255,
+        255,
+        255
+      ],
+      "analysis_mode": "local_heuristic",
+      "output_filename": "产品主图反面.jpg",
+      "template_path": "01_prepare/crop_template_pack/产品主图反面.jpg",
+      "template_url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图反面.jpg",
+      "smart_layer_name": "产品主图反面",
+      "task_crop_spec": null
+    },
+    {
+      "template_filename": "产品主图正面.png",
+      "templateRole": "hero",
+      "templateSlot": "front_main",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 3901,
+      "height": 3648,
+      "canvas_ratio": 1.0693530701754386,
+      "subject_bbox": [
+        0.03793899000256345,
+        0.06880482456140351,
+        0.9241220199948731,
+        0.871984649122807
+      ],
+      "subject_bbox_method": "visible_color_refined_alpha",
+      "subject_position": {
+        "x": 0.5,
+        "y": 0.504797149122807
+      },
+      "subject_ratio": 0.8058202153518891,
+      "background_color": [
+        255,
+        255,
+        255
+      ],
+      "analysis_mode": "local_heuristic",
+      "output_filename": "产品主图正面.png",
+      "template_path": "01_prepare/crop_template_pack/产品主图正面.png",
+      "template_url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图正面.png",
+      "smart_layer_name": "产品主图正面",
+      "task_crop_spec": null
+    },
+    {
+      "template_filename": "侧口袋.png",
+      "templateRole": "side",
+      "templateSlot": "side_pocket_detail",
+      "filename_semantic_tags": [
+        "side_pocket_detail"
+      ],
+      "width": 3033,
+      "height": 2947,
+      "canvas_ratio": 1.029182219205972,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "subject_bbox_method": "visible_color",
+      "subject_position": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "subject_ratio": 1.0,
+      "background_color": [
+        181,
+        188,
+        201
+      ],
+      "analysis_mode": "local_heuristic",
+      "output_filename": "侧口袋.png",
+      "template_path": "01_prepare/crop_template_pack/侧口袋.png",
+      "template_url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/侧口袋.png",
+      "smart_layer_name": "侧口袋",
+      "task_crop_spec": {
+        "target_description": "裤装侧口袋的真实开口结构；可以是拉链、包边或无拉链款。定位只依据袋口从真实起点到真实终点的结构关系，不把拉链轨道、拉片、颜色或装饰五金作为目标存在的必要条件。",
+        "composition_anchor": {
+          "target_position": [
+            0.574,
+            0.503
+          ],
+          "description": "以模板中完整侧口袋开口的视觉中心定位；该开口位于画面右半部并接近垂直居中。",
+          "landmark_name": "pocketOpening"
+        },
+        "quality_rules": [
+          "完整包含 pocketOpening 的实际开口及其上下两个结构端点，不得裁断或遮挡。",
+          "最终裁剪必须将 pocketOpening 的视觉中心放置在归一化模板坐标 [0.574,0.503]。",
+          "保持目标像素宽高比 1.02918222；不得拉伸、旋转或改变服装结构比例。",
+          "保留开口左侧较宽的裤身面料语境，以及右侧可辨识的侧片或侧缝语境。",
+          "口袋开口必须清晰可辨，不能因阴影、低对比度或过度锐化而与普通褶皱混淆。",
+          "允许腰头、裤腿和长侧缝在画面边界处自然延续，但不得把 pocketOpening 当作可裁断的长缝。",
+          "不得以狭窄的开口框代替整体构图视野；成片需维持 calibration_target_bbox 所表达的周边服装范围。",
+          "关键主体尺度按 pocketOpening 框相对最终裁剪框的最大轴占比计算，并须落入 subject_scale_range。",
+          "袋口真实起点和终点必须完整位于裁切范围内。",
+          "不得因当前SKU没有拉链、拉片或与模板不同的包边而判定目标不存在。",
+          "calibration_target_bbox 是模板构图包络，不能替换为狭窄袋口 landmark bbox。"
+        ],
+        "template_filename": "侧口袋.png",
+        "required_landmarks": [
+          {
+            "importance": "critical",
+            "geometry_role": "must_contain",
+            "description": "完整可见的侧口袋真实开口，从上端加固结构点沿开口边缘延伸至下端加固结构点；两个端点均必须落在裁剪内。",
+            "name": "pocketOpening"
+          },
+          {
+            "importance": "supporting",
+            "geometry_role": "context_only",
+            "description": "口袋右侧向下延伸的裤装侧缝或侧片结构，只需保留可辨识的代表性段落，不要求整条缝完整。",
+            "name": "sideSeam"
+          },
+          {
+            "importance": "supporting",
+            "geometry_role": "context_only",
+            "description": "仅在款式实际具有拉链时记录沿口袋开口分布的拉链轨道；通用侧口袋任务不以其为必要条件。",
+            "name": "zipperTrack"
+          },
+          {
+            "importance": "supporting",
+            "geometry_role": "context_only",
+            "description": "仅在款式实际具有拉链头时记录；缺失不得导致侧口袋裁剪不合格。",
+            "name": "zipperPull"
+          }
+        ],
+        "optional_context": [
+          "腰头下缘或腰部横向缝线",
+          "口袋左侧的裤身面料",
+          "口袋右侧的侧片轮廓",
+          "抽绳、标签等非目标款式信息",
+          "仅在款式实际具有拉链时记录沿口袋开口分布的拉链轨道；通用侧口袋任务不以其为必要条件。",
+          "仅在款式实际具有拉链头时记录；缺失不得导致侧口袋裁剪不合格。",
+          "当前SKU实际存在的拉链轨道、滑块、拉片或装饰包边"
+        ],
+        "calibration_target_bbox": {
+          "height": 0.44,
+          "x": 0.125,
+          "y": 0.205,
+          "width": 0.67926027
+        },
+        "forbidden_content": [
+          "裁断 pocketOpening 的任一真实结构端点",
+          "将普通褶皱、装饰明线或侧缝误判为口袋开口",
+          "大面积无关背景挤压侧口袋主体",
+          "严重过曝、欠曝、模糊或遮挡导致开口结构不可识别"
+        ],
+        "target_aspect_ratio": 1.02918222,
+        "boundary_policy": "pocketOpening 是有界结构，完整开口及两个真实端点必须留在裁剪内并满足安全边距；腰头、裤腿、长侧缝及连续面料可在边界自然截断。若空间不足，优先向允许方向扩展，不得通过裁掉开口端点来维持构图。",
+        "allowed_expansion_priority": [
+          "left",
+          "top",
+          "bottom",
+          "right"
+        ],
+        "calibration_landmarks": [
+          {
+            "found": true,
+            "visibility": "clear",
+            "extent_points": [
+              [
+                0.626,
+                0.369
+              ],
+              [
+                0.568,
+                0.687
+              ]
+            ],
+            "name": "pocketOpening",
+            "point": [
+              0.594,
+              0.528
+            ],
+            "bbox": {
+              "height": 0.321,
+              "x": 0.558,
+              "y": 0.368,
+              "width": 0.07
+            }
+          },
+          {
+            "found": true,
+            "visibility": "partial",
+            "extent_points": [
+              [
+                0.654,
+                0.306
+              ],
+              [
+                0.643,
+                0.84
+              ]
+            ],
+            "name": "sideSeam",
+            "point": [
+              0.648,
+              0.573
+            ],
+            "bbox": {
+              "height": 0.534,
+              "x": 0.638,
+              "y": 0.306,
+              "width": 0.021
+            }
+          },
+          {
+            "found": false,
+            "visibility": "not_visible",
+            "extent_points": [],
+            "name": "zipperTrack",
+            "point": null,
+            "bbox": null
+          },
+          {
+            "found": false,
+            "visibility": "not_visible",
+            "extent_points": [],
+            "name": "zipperPull",
+            "point": null,
+            "bbox": null
+          }
+        ],
+        "subject_scale_range": [
+          0.68,
+          0.82
+        ],
+        "must_preserve": [
+          "侧口袋开口的完整连续轮廓",
+          "口袋开口上端与下端的真实结构端点",
+          "开口左侧较宽、右侧较窄的模板式周边语境",
+          "口袋与裤装侧部结构之间的空间关系",
+          "侧口袋开口的两个真实结构端点及端点之间的完整开口",
+          "足够辨认袋口安装位置的周围裤片结构"
+        ],
+        "target_object": "sidePocketOpening",
+        "geometry_mode": "bounded_subject",
+        "padding_rules": {
+          "right": [
+            0.12,
+            0.24
+          ],
+          "left": [
+            0.28,
+            0.42
+          ],
+          "bottom": [
+            0.08,
+            0.17
+          ],
+          "top": [
+            0.08,
+            0.17
+          ]
+        },
+        "crop_spec_version": "task-crop-spec-v12-stable-composition-envelope",
+        "generated_by": "gpt-5.6-sol",
+        "scope": "task",
+        "calibration_landmarks_source": "sol_unverified",
+        "calibration_subject_scale": 0.72954545,
+        "calibration_source": {
+          "file_sha256": "751fb3ad5742ff5ec27b84b89e8c384fd9902eba863ffd4c74e78a9921e3c6c1",
+          "image_size": [
+            3648,
+            5472
+          ],
+          "coordinate_space": "exif_transposed_normalized"
+        },
+        "job_id": "job_7a0c092162",
+        "profile_id": null,
+        "usage": {},
+        "service_tier": "default",
+        "response_id": "resp_05a90c2bd2ee4959006a87ffef5a8887d0bc1d32f1eca707a7",
+        "request_id": "req_1d2c14e4afa645bababb1f5bfd354643",
+        "elapsed_seconds": 42.3,
+        "runtime_resolved_calibration_landmarks": [
+          {
+            "name": "pocketOpening",
+            "found": true,
+            "point": [
+              0.6145,
+              0.5609999999999999
+            ],
+            "bbox": {
+              "x": 0.5589999999999999,
+              "y": 0.372,
+              "width": 0.1110000000000001,
+              "height": 0.378
+            },
+            "extent_points": [],
+            "visibility": "clear"
+          },
+          {
+            "name": "sideSeam",
+            "found": false,
+            "point": null,
+            "bbox": null,
+            "extent_points": [],
+            "visibility": "not_visible"
+          },
+          {
+            "name": "zipperTrack",
+            "found": false,
+            "point": null,
+            "bbox": null,
+            "extent_points": [],
+            "visibility": "not_visible"
+          },
+          {
+            "name": "zipperPull",
+            "found": false,
+            "point": null,
+            "bbox": null,
+            "extent_points": [],
+            "visibility": "not_visible"
+          }
+        ],
+        "runtime_resolved_calibration_landmarks_confidence": 0.98,
+        "runtime_resolution_source": "preflight.json"
+      }
+    },
+    {
+      "template_filename": "后口袋.jpg",
+      "templateRole": "hero",
+      "templateSlot": "rear_pocket_detail",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 1784,
+      "height": 1750,
+      "canvas_ratio": 1.0194285714285714,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "subject_bbox_method": "visible_color",
+      "subject_position": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "subject_ratio": 1.0,
+      "background_color": [
+        124,
+        138,
+        159
+      ],
+      "analysis_mode": "local_heuristic",
+      "output_filename": "后口袋.jpg",
+      "template_path": "01_prepare/crop_template_pack/后口袋.jpg",
+      "template_url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/后口袋.jpg",
+      "smart_layer_name": "后口袋",
+      "task_crop_spec": {
+        "target_description": "展示裤装后部贴袋的完整轮廓、袋口和必要的周围裤身结构，复现模板中后口袋位于画面中下部、腰头仅作为上方环境的近景构图。",
+        "composition_anchor": {
+          "target_position": [
+            0.482,
+            0.57
+          ],
+          "description": "以后口袋袋体完整外轮廓的视觉中心定位；该位置直接测自裁剪模板坐标。",
+          "landmark_name": "pocketBag"
+        },
+        "quality_rules": [
+          "后口袋袋体的完整可见外轮廓必须位于裁剪内，不得切断袋口两端、左右侧边或袋底折角。",
+          "袋口应清晰可辨，并保留其两个真实结构端点；不得把袋口框扩展到腰头、长缝线或周围裤身。",
+          "构图必须以 pocketBag 的视觉中心对齐到模板归一化位置 [0.482,0.570]，不得使用校准源坐标替代。",
+          "保留袋口上方裤身以及左侧缝线的代表性环境，但这些环境结构允许在裁剪边界处自然截断。",
+          "后口袋在最终裁剪中的关键尺度必须落入 subject_scale_range；尺度仅按关键 must_contain 地标 pocketBag 计算。",
+          "允许未来商品的颜色、面料、明暗、印花、袋形细节和装饰不同，但必须仍能识别为完整后口袋结构。",
+          "模板中的金属气眼或其他五金不是业务目标；未来商品缺少五金不得判为不合格，也不得以五金作为定位依据。",
+          "不得为追求留白而缩小至后口袋结构不清晰，也不得放大至切掉袋体任何一侧。",
+          "输出必须满足精确像素宽高比 1.01942857，不得拉伸、旋转或非等比变形。",
+          "若无法同时满足完整袋体、精确宽高比和锚点位置，应优先扩展允许方向，不得裁断 pocketBag。"
+        ],
+        "template_filename": "后口袋.jpg",
+        "required_landmarks": [
+          {
+            "importance": "critical",
+            "geometry_role": "must_contain",
+            "description": "完整可见的后部贴袋袋体，包括袋口边缘、左右侧边、底边及底部折角；其全部观察到的外轮廓必须进入裁剪。",
+            "name": "pocketBag"
+          },
+          {
+            "importance": "supporting",
+            "geometry_role": "must_contain",
+            "description": "后口袋顶部真实开口，从左侧结构端点至右侧结构端点的完整可见线段；不得以装饰缝线或腰头代替。",
+            "name": "pocketOpening"
+          },
+          {
+            "importance": "supporting",
+            "geometry_role": "context_only",
+            "description": "口袋左侧附近的裤身纵向侧缝，仅需保留代表性可见段，用于复现模板周围结构，不要求整条缝线进入裁剪。",
+            "name": "sideSeam"
+          }
+        ],
+        "optional_context": [
+          "裁剪顶部可见的弹性腰头下缘或局部腰头",
+          "口袋左右及下方适量连续裤身面料",
+          "服装右侧外轮廓及少量纯背景",
+          "口袋上的气眼、扣件或装饰缝线（仅在商品本身存在时保留）"
+        ],
+        "calibration_target_bbox": {
+          "height": 0.59523,
+          "x": 0.015,
+          "y": 0.195,
+          "width": 0.91
+        },
+        "forbidden_content": [
+          "裁断后口袋袋体任一完整可见边缘或底部折角",
+          "将前袋、侧袋或其他非后口袋结构作为主体",
+          "以气眼、纽扣、标签、拉链或装饰线替代后口袋主体定位",
+          "大面积无关背景压缩后口袋的商品展示尺度",
+          "严重遮挡、折叠或阴影导致袋口或袋体轮廓无法判断",
+          "改变商品比例的拉伸、透视矫变或旋转构图"
+        ],
+        "target_aspect_ratio": 1.01942857,
+        "boundary_policy": "严格包含 pocketBag 与 pocketOpening 的完整观察范围，并按安全边距保持模板式周围裤身。sideSeam、腰头及裤身延续属于环境，可在边界处自然截断。若当前边界不足以容纳关键结构，应按扩展优先级外扩；不得通过切断关键结构或改变宽高比解决。",
+        "allowed_expansion_priority": [
+          "top",
+          "left",
+          "right",
+          "bottom"
+        ],
+        "calibration_landmarks": [
+          {
+            "found": true,
+            "visibility": "clear",
+            "extent_points": [
+              [
+                0.286,
+                0.444
+              ],
+              [
+                0.73,
+                0.4445
+              ]
+            ],
+            "name": "pocketBag",
+            "point": [
+              0.508,
+              0.616
+            ],
+            "bbox": {
+              "height": 0.344,
+              "x": 0.286,
+              "y": 0.444,
+              "width": 0.444
+            }
+          },
+          {
+            "found": true,
+            "visibility": "clear",
+            "extent_points": [
+              [
+                0.293,
+                0.449
+              ],
+              [
+                0.702,
+                0.437
+              ]
+            ],
+            "name": "pocketOpening",
+            "point": [
+              0.4975,
+              0.443
+            ],
+            "bbox": {
+              "height": 0.012,
+              "x": 0.293,
+              "y": 0.437,
+              "width": 0.409
+            }
+          },
+          {
+            "found": true,
+            "visibility": "partial",
+            "extent_points": [
+              [
+                0.174,
+                0.319
+              ],
+              [
+                0.127,
+                0.855
+              ]
+            ],
+            "name": "sideSeam",
+            "point": [
+              0.151,
+              0.587
+            ],
+            "bbox": {
+              "height": 0.536,
+              "x": 0.127,
+              "y": 0.319,
+              "width": 0.047
+            }
+          }
+        ],
+        "subject_scale_range": [
+          0.54,
+          0.62
+        ],
+        "must_preserve": [
+          "完整后口袋袋体外轮廓",
+          "完整袋口及左右真实端点",
+          "后口袋在模板中的中下部位置与尺度",
+          "袋口上方必要裤身环境",
+          "左侧纵向缝线的代表性可见段",
+          "商品本身真实的面料与结构形态"
+        ],
+        "target_object": "裤装后口袋",
+        "geometry_mode": "bounded_subject",
+        "padding_rules": {
+          "right": [
+            0.18,
+            0.3
+          ],
+          "left": [
+            0.16,
+            0.28
+          ],
+          "bottom": [
+            0.08,
+            0.18
+          ],
+          "top": [
+            0.2,
+            0.34
+          ]
+        },
+        "crop_spec_version": "task-crop-spec-v12-stable-composition-envelope",
+        "generated_by": "gpt-5.6-sol",
+        "scope": "task",
+        "calibration_landmarks_source": "sol_unverified",
+        "calibration_subject_scale": 0.57792786,
+        "calibration_source": {
+          "file_sha256": "d8d56006651bea561aa3406cd13ad3b4afbbb198c4b1c8e1c286807c00eb3fc4",
+          "image_size": [
+            2109,
+            3163
+          ],
+          "coordinate_space": "exif_transposed_normalized"
+        },
+        "job_id": "job_7a0c092162",
+        "profile_id": null,
+        "usage": {},
+        "service_tier": "default",
+        "response_id": "resp_07c68284fae9b66c006a88001c7ed487d087731ea9da5bbf7e",
+        "request_id": "req_3bf4fb5693eb4ca8b7da6e9c46507136",
+        "elapsed_seconds": 54.7,
+        "runtime_resolved_calibration_landmarks": [
+          {
+            "name": "pocketBag",
+            "found": true,
+            "point": [
+              0.496,
+              0.629
+            ],
+            "bbox": {
+              "x": 0.283,
+              "y": 0.455,
+              "width": 0.449,
+              "height": 0.349
+            },
+            "extent_points": [],
+            "visibility": "clear"
+          },
+          {
+            "name": "pocketOpening",
+            "found": true,
+            "point": [
+              0.497,
+              0.464
+            ],
+            "bbox": {
+              "x": 0.309,
+              "y": 0.453,
+              "width": 0.396,
+              "height": 0.033
+            },
+            "extent_points": [],
+            "visibility": "clear"
+          },
+          {
+            "name": "sideSeam",
+            "found": true,
+            "point": [
+              0.141,
+              0.562
+            ],
+            "bbox": {
+              "x": 0.085,
+              "y": 0.328,
+              "width": 0.029,
+              "height": 0.532
+            },
+            "extent_points": [],
+            "visibility": "clear"
+          }
+        ],
+        "runtime_resolved_calibration_landmarks_confidence": 0.99,
+        "runtime_resolution_source": "preflight.json"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "sku": "1124413001",
+      "source_filename": "001_产品主图二合一正面.jpg",
+      "source_path": "01_prepare/raw/1124413001/001_产品主图二合一正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.1814236111111111,
+        0.03307291666666667,
+        0.8152777777777778,
+        0.9669270833333333
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S01",
+        "input_integrity": "passed",
+        "byte_sha256": "c337ce6e72aaa273a391903e42ac83bc86e62dced12e306427fdb462bc4a6498",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "002_产品主图二合一正面.png",
+      "source_path": "01_prepare/raw/1124413001/002_产品主图二合一正面.png",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 4329,
+      "height": 3292,
+      "subject_bbox": [
+        0.000231000231000231,
+        0.0,
+        0.9824439824439825,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S02",
+        "input_integrity": "passed",
+        "byte_sha256": "2ed328a87a5eb6607e2f4f35cdde4b35cfee8293b0f65113e2defa334a317253",
+        "pixel_size": [
+          4329,
+          3292
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": true,
+        "transparent_fraction": 0.227502,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "003_产品主图反面.jpg",
+      "source_path": "01_prepare/raw/1124413001/003_产品主图反面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.15243055555555557,
+        0.07864583333333333,
+        0.7671875,
+        0.9213541666666667
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S03",
+        "input_integrity": "passed",
+        "byte_sha256": "8515c90f601a6d169ca624f677954e784b9460000b8ac94b40fb685cb3236831",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "004_产品主图反面.png",
+      "source_path": "01_prepare/raw/1124413001/004_产品主图反面.png",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.18524305555555556,
+        0.07864583333333333,
+        0.690625,
+        0.8557291666666667
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S04",
+        "input_integrity": "passed",
+        "byte_sha256": "5425215c3f216d07f0d85a99c14781c15824150944d816c442fe9ac24ea94742",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": true,
+        "transparent_fraction": 0.523094,
+        "background_risk": "high_transparency",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "005_产品主图正面.jpg",
+      "source_path": "01_prepare/raw/1124413001/005_产品主图正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.1951388888888889,
+        0.03333333333333333,
+        0.7652777777777777,
+        0.94609375
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S05",
+        "input_integrity": "passed",
+        "byte_sha256": "b1b48838065292573b1e2750d8ae34d29846f23f6bbffe9082815eba1bd7fedd",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "006_侧口袋.jpg",
+      "source_path": "01_prepare/raw/1124413001/006_侧口袋.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "side_pocket_detail"
+      ],
+      "width": 4329,
+      "height": 3292,
+      "subject_bbox": [
+        0.17717717717717718,
+        0.07594167679222358,
+        0.4303534303534304,
+        0.9240583232077765
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S06",
+        "input_integrity": "passed",
+        "byte_sha256": "1ee17121ea87244c9740f727b73459d40187a0307289f62aead861b4e5cbfd4c",
+        "pixel_size": [
+          4329,
+          3292
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "007_内衬弹力.jpg",
+      "source_path": "01_prepare/raw/1124413001/007_内衬弹力.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S07",
+        "input_integrity": "passed",
+        "byte_sha256": "0e7af9fdf8f8b0227267f41644da04c22bc471d4ec12a810d7301110998b3337",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "008_内衬裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413001/008_内衬裤脚.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S08",
+        "input_integrity": "passed",
+        "byte_sha256": "f8c1bf891b5972f246f97ca0fd44c50f7908eb6ddb22821036ccc54eafd69f6b",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "009_内衬裤脚_1.jpg",
+      "source_path": "01_prepare/raw/1124413001/009_内衬裤脚_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        0.9982638888888888,
+        0.9174479166666667
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        0.9982638888888888,
+        0.9174479166666667
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S09",
+        "input_integrity": "passed",
+        "byte_sha256": "0a11d5dfbb7bd6ce81f4250510818bb3e73ae825f37d6c6a1e103f5999cdd80b",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "010_内里.jpg",
+      "source_path": "01_prepare/raw/1124413001/010_内里.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 4329,
+      "height": 3292,
+      "subject_bbox": [
+        0.060291060291060294,
+        0.01701093560145808,
+        0.9166089166089166,
+        0.9693195625759417
+      ],
+      "detail_bbox": [
+        0.060291060291060294,
+        0.01701093560145808,
+        0.9166089166089166,
+        0.9693195625759417
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S10",
+        "input_integrity": "passed",
+        "byte_sha256": "20eaebb9de4bdedcf9feeffc17b8dc9b134876e0694c5777aa68b197e66f2d71",
+        "pixel_size": [
+          4329,
+          3292
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "011_内里腰头.jpg",
+      "source_path": "01_prepare/raw/1124413001/011_内里腰头.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S11",
+        "input_integrity": "passed",
+        "byte_sha256": "1f03c13b36df58761d5e67cb96ecd479eaf7268df5582365c2aba68c0dce2a2b",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "012_内里腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413001/012_内里腰头_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.12604166666666666,
+        0.9645833333333333,
+        0.8739583333333333
+      ],
+      "detail_bbox": [
+        0.0,
+        0.12604166666666666,
+        0.9645833333333333,
+        0.8739583333333333
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S12",
+        "input_integrity": "passed",
+        "byte_sha256": "8216babc4b41615bd6852706997e8668a04919036684b11c8f47b8e1d098d3bf",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "013_后口袋.jpg",
+      "source_path": "01_prepare/raw/1124413001/013_后口袋.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S13",
+        "input_integrity": "passed",
+        "byte_sha256": "56748c2b2548b657a66abf9aa295a47279acd73fe3d87ebc36844ea852bc037f",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "014_后口袋_1.jpg",
+      "source_path": "01_prepare/raw/1124413001/014_后口袋_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 4329,
+      "height": 3292,
+      "subject_bbox": [
+        0.04781704781704782,
+        0.0,
+        0.7800877800877801,
+        1.0
+      ],
+      "detail_bbox": [
+        0.04781704781704782,
+        0.0,
+        0.7800877800877801,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S14",
+        "input_integrity": "passed",
+        "byte_sha256": "6393c4f2adfe75ef09de6d35b57558d2020df2262664411bdf6806fe59afa212",
+        "pixel_size": [
+          4329,
+          3292
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "015_后口袋_2.jpg",
+      "source_path": "01_prepare/raw/1124413001/015_后口袋_2.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S15",
+        "input_integrity": "passed",
+        "byte_sha256": "3d64714c56774142512f06c58f730440d6edc42d570e73d96b01568ad0a47a9b",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "016_后口袋_3.jpg",
+      "source_path": "01_prepare/raw/1124413001/016_后口袋_3.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S16",
+        "input_integrity": "passed",
+        "byte_sha256": "d5ed1210e9f87de45a5fd16ed68bda298472e44cf9de015072b453f98dbd668b",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "017_精密车线.jpg",
+      "source_path": "01_prepare/raw/1124413001/017_精密车线.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S17",
+        "input_integrity": "passed",
+        "byte_sha256": "62050899ff44eb82b8d5c26ad0a7e4eb06c5494939aee1c0e098b90b3b93c8e0",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "018_腰头.jpg",
+      "source_path": "01_prepare/raw/1124413001/018_腰头.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S18",
+        "input_integrity": "passed",
+        "byte_sha256": "04d87bb95400a075a04489f47cd6836a1532d9b781307e301ccc26ebda0e3d71",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "019_腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413001/019_腰头_1.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S19",
+        "input_integrity": "passed",
+        "byte_sha256": "f80ff2ab41f40ca92dd2bbed9a584b7fdcf811d05bc9e0465600212c5406460f",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "020_裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413001/020_裤脚.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S20",
+        "input_integrity": "passed",
+        "byte_sha256": "1b2bc8955ca281007345668e86e1fd1eeb2b0db445295ad96cd1cc9151f9ddc0",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413001",
+      "source_filename": "021_面料质感.jpg",
+      "source_path": "01_prepare/raw/1124413001/021_面料质感.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "outer_fabric_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S21",
+        "input_integrity": "passed",
+        "byte_sha256": "6e97396c8c1c836e26a3f4ae16a48363cddf44f0ac8e2ec860a973140f53f176",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "001_产品主图二合一正面.jpg",
+      "source_path": "01_prepare/raw/1124413007/001_产品主图二合一正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0006944444444444445,
+        0.0,
+        0.9993055555555556,
+        0.9924479166666667
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S01",
+        "input_integrity": "passed",
+        "byte_sha256": "bfebc05a19c33f4db664453af3c7c2c9a55b22b379dba1d33fd21cf47f7bbf90",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "002_产品主图二合一正面.png",
+      "source_path": "01_prepare/raw/1124413007/002_产品主图二合一正面.png",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.11579861111111112,
+        0.07890625,
+        0.7685763888888889,
+        0.8421875
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S02",
+        "input_integrity": "passed",
+        "byte_sha256": "e392444226c1e0b6a73c51165bedda98c4bbb3174141d07c3648b14a0637cb78",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": true,
+        "transparent_fraction": 0.509092,
+        "background_risk": "high_transparency",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "003_产品主图反面.jpg",
+      "source_path": "01_prepare/raw/1124413007/003_产品主图反面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.00798611111111111,
+        0.002864583333333333,
+        0.9887152777777778,
+        0.9971354166666667
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S03",
+        "input_integrity": "passed",
+        "byte_sha256": "f74e68263f54cfdf39b07a6e0a053ce53e55b01cd00fb1367c3eecd63fcc28eb",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "004_产品主图反面.png",
+      "source_path": "01_prepare/raw/1124413007/004_产品主图反面.png",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.18020833333333333,
+        0.057291666666666664,
+        0.7206597222222222,
+        0.88828125
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S04",
+        "input_integrity": "passed",
+        "byte_sha256": "fee3c1e6c68466d028c57c21c3e1d64af671e8706abd89d45497f8ef54fb4574",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": true,
+        "transparent_fraction": 0.477172,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "005_产品主图正面.jpg",
+      "source_path": "01_prepare/raw/1124413007/005_产品主图正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.026909722222222224,
+        0.020833333333333332,
+        0.9730902777777778,
+        0.9791666666666666
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S05",
+        "input_integrity": "passed",
+        "byte_sha256": "97aac52cfd73efc7e06921d30eaaf687cb568f32fece639abd1be8fec2707575",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "006_侧口袋.jpg",
+      "source_path": "01_prepare/raw/1124413007/006_侧口袋.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "side_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S06",
+        "input_integrity": "passed",
+        "byte_sha256": "79c0dc018c414237d9b30c18b83479a866a8f06a44dcdf817a363b4aeac40fcb",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "007_内衬弹力.jpg",
+      "source_path": "01_prepare/raw/1124413007/007_内衬弹力.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S07",
+        "input_integrity": "passed",
+        "byte_sha256": "a217d27aec448f76ec254417eaad2e7d381295f6561390d14d543795ae269bc6",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "008_内衬弹力_1.jpg",
+      "source_path": "01_prepare/raw/1124413007/008_内衬弹力_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S08",
+        "input_integrity": "passed",
+        "byte_sha256": "5e88909c836880ec13755ddaa02e100470daf7a4abbb0af8c249091f1f7a2925",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "009_内衬裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413007/009_内衬裤脚.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S09",
+        "input_integrity": "passed",
+        "byte_sha256": "66300a532ded7cf2ec73de53fec90b4881a63c25c68f217130589b2becd7ceb4",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "010_内衬裤脚_1.jpg",
+      "source_path": "01_prepare/raw/1124413007/010_内衬裤脚_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        0.9993055555555556,
+        0.9830729166666666
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        0.9993055555555556,
+        0.9830729166666666
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S10",
+        "input_integrity": "passed",
+        "byte_sha256": "a65d0d0866db5794be868772a7f25b9bca9a9cb851c22357e0d4a894a2fe19ea",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "011_内里.jpg",
+      "source_path": "01_prepare/raw/1124413007/011_内里.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S11",
+        "input_integrity": "passed",
+        "byte_sha256": "3abd130c69d2c984ebafceb1ad34e3485ae3004f78be028c9b18536bee88a050",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "012_内里腰头.jpg",
+      "source_path": "01_prepare/raw/1124413007/012_内里腰头.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.17395833333333333,
+        0.8201388888888889,
+        0.8260416666666667
+      ],
+      "detail_bbox": [
+        0.0,
+        0.17395833333333333,
+        0.8201388888888889,
+        0.8260416666666667
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S12",
+        "input_integrity": "passed",
+        "byte_sha256": "925a24074564edc3518508dbed4a86b5b132ebf73e95fbe034cd39876227702e",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "013_内里腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413007/013_内里腰头_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S13",
+        "input_integrity": "passed",
+        "byte_sha256": "dbcb6690876e2bd48e90c690971fcb63dc92095c06664c58cbfdd9c296d2d187",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "014_后口袋.jpg",
+      "source_path": "01_prepare/raw/1124413007/014_后口袋.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        0.996875,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        0.996875,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S14",
+        "input_integrity": "passed",
+        "byte_sha256": "b47b008011f4251e84dbd7b93c0c1832dac9f0104c9db4f8a05da53ac305d896",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "015_后口袋_1.jpg",
+      "source_path": "01_prepare/raw/1124413007/015_后口袋_1.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S15",
+        "input_integrity": "passed",
+        "byte_sha256": "d7a31e3501c7a4fd3643855804f7140ffab11d6a435cf8fe22342652e0a1cc7e",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "016_后口袋_2.jpg",
+      "source_path": "01_prepare/raw/1124413007/016_后口袋_2.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.055989583333333336,
+        0.8763888888888889,
+        0.9440104166666666
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S16",
+        "input_integrity": "passed",
+        "byte_sha256": "e77ab88138c50739a55a6f39cfc8415de4b84f935cd8426518d1ea634d14f682",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "017_后口袋_3.jpg",
+      "source_path": "01_prepare/raw/1124413007/017_后口袋_3.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S17",
+        "input_integrity": "passed",
+        "byte_sha256": "5712602a6dc3e0d4e73571c5e556edc5655235cb68c402e22c340f4a8d86d1ae",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "018_精密车线.jpg",
+      "source_path": "01_prepare/raw/1124413007/018_精密车线.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S18",
+        "input_integrity": "passed",
+        "byte_sha256": "eacd117f239843d9ba47d3de1325c771316a48b44478ca6cc22420857299fbbb",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "019_腰头.jpg",
+      "source_path": "01_prepare/raw/1124413007/019_腰头.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S19",
+        "input_integrity": "passed",
+        "byte_sha256": "3ce28d7af28bfcccd9bbfb8984436a09a43c10df61f4b52225bd0e70ab1b8c9f",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "020_腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413007/020_腰头_1.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S20",
+        "input_integrity": "passed",
+        "byte_sha256": "61411bc3be04b7b5d746205774111654cb6dac4925997df7d7a0d7bfe04c9080",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "021_裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413007/021_裤脚.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S21",
+        "input_integrity": "passed",
+        "byte_sha256": "f48439535424c91ee75c9c76543b8b822c06e78d59c19c644637ef86456b29c7",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413007",
+      "source_filename": "022_面料质感.jpg",
+      "source_path": "01_prepare/raw/1124413007/022_面料质感.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "outer_fabric_detail"
+      ],
+      "width": 4494,
+      "height": 3077,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S22",
+        "input_integrity": "passed",
+        "byte_sha256": "9cb23f7244785fc38443157302921804cabf9e60bc62fcb245702200dc6e9e0e",
+        "pixel_size": [
+          4494,
+          3077
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "001_产品主图二合一正面.jpg",
+      "source_path": "01_prepare/raw/1124413008/001_产品主图二合一正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.011805555555555555,
+        0.0,
+        0.9881944444444445,
+        0.9984375
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S01",
+        "input_integrity": "passed",
+        "byte_sha256": "8362192fde991ed4767798bc4ddfee33b4ec7ccdbb0c4a8caa98748d95865a8c",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "002_产品主图二合一正面.png",
+      "source_path": "01_prepare/raw/1124413008/002_产品主图二合一正面.png",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.1753472222222222,
+        0.07630208333333334,
+        0.7576388888888889,
+        0.8161458333333333
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S02",
+        "input_integrity": "passed",
+        "byte_sha256": "127c6c98aefb8829143ef5eceab51e12c722dc8ca29da8bf4d8d046503fc2df8",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": true,
+        "transparent_fraction": 0.523039,
+        "background_risk": "high_transparency",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "003_产品主图反面.jpg",
+      "source_path": "01_prepare/raw/1124413008/003_产品主图反面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "back_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0045138888888888885,
+        0.023697916666666666,
+        0.9953125,
+        0.9736979166666667
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S03",
+        "input_integrity": "passed",
+        "byte_sha256": "85cfc1be93ded6be2d16142aa9cb7c48d6465c182a649f4680b47907e4e3d73d",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "004_产品主图正面.jpg",
+      "source_path": "01_prepare/raw/1124413008/004_产品主图正面.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "front_main"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.023958333333333335,
+        0.009114583333333334,
+        0.9753472222222223,
+        0.9908854166666666
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S04",
+        "input_integrity": "passed",
+        "byte_sha256": "70855c8b07fa17b3a07af76034fe1d92a4b23d08d0c7e238aac91e3a0be21a3a",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "005_侧口袋.jpg",
+      "source_path": "01_prepare/raw/1124413008/005_侧口袋.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "side_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S05",
+        "input_integrity": "passed",
+        "byte_sha256": "1889b66db609fa22324923db1fa4af1b861ef94ee4288b68d430c50d38c44df1",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "006_内衬弹力.jpg",
+      "source_path": "01_prepare/raw/1124413008/006_内衬弹力.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S06",
+        "input_integrity": "passed",
+        "byte_sha256": "68c4e822cd02f7152aaceb0096071412d41650067e8e42b16c34fcd84a97fb56",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "007_内衬裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413008/007_内衬裤脚.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        0.9935763888888889,
+        0.9518229166666666
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        0.9935763888888889,
+        0.9518229166666666
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S07",
+        "input_integrity": "passed",
+        "byte_sha256": "46136e7bd27faa4c19410b443b41b53fdc1607ea3e132757f40faf492111a143",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "008_内衬裤脚_1.jpg",
+      "source_path": "01_prepare/raw/1124413008/008_内衬裤脚_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S08",
+        "input_integrity": "passed",
+        "byte_sha256": "f034832f65768154d03f839d7a861d112f78edf0272a8d5bc44d00c2013327e7",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "009_内里.jpg",
+      "source_path": "01_prepare/raw/1124413008/009_内里.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0006944444444444445,
+        0.0,
+        0.9993055555555556,
+        0.9989583333333333
+      ],
+      "detail_bbox": [
+        0.0006944444444444445,
+        0.0,
+        0.9993055555555556,
+        0.9989583333333333
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S09",
+        "input_integrity": "passed",
+        "byte_sha256": "334346c7d55891a68600093a0f1126246499e0f03dce9c3db282eea7583b64e4",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "010_内里腰头.jpg",
+      "source_path": "01_prepare/raw/1124413008/010_内里腰头.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.005208333333333333,
+        1.0,
+        0.9947916666666666
+      ],
+      "detail_bbox": [
+        0.0,
+        0.005208333333333333,
+        1.0,
+        0.9947916666666666
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S10",
+        "input_integrity": "passed",
+        "byte_sha256": "2c6c0bd0818da35e977b5a5162bb2887086037d5468a42f933c1e5c757017044",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "011_内里腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413008/011_内里腰头_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail",
+        "lining_view"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.11692708333333333,
+        0.9074652777777777,
+        0.8830729166666667
+      ],
+      "detail_bbox": [
+        0.0,
+        0.11692708333333333,
+        0.9074652777777777,
+        0.8830729166666667
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S11",
+        "input_integrity": "passed",
+        "byte_sha256": "be88479fd85c9440416f28cb798bb134200040a933b6c6d878c840cf7e1801bd",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "012_后口袋.jpg",
+      "source_path": "01_prepare/raw/1124413008/012_后口袋.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S12",
+        "input_integrity": "passed",
+        "byte_sha256": "8623e2dd6105f8184f3300f4fbe1a47a614ee30bf2c07b96cc1e823f9d50dc49",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "013_后口袋_1.jpg",
+      "source_path": "01_prepare/raw/1124413008/013_后口袋_1.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S13",
+        "input_integrity": "passed",
+        "byte_sha256": "0dd84629d8ee7ed51c26db887f2604d9d2e3f5e8961276ff450b3e0c503d3e24",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "014_后口袋_2.jpg",
+      "source_path": "01_prepare/raw/1124413008/014_后口袋_2.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S14",
+        "input_integrity": "passed",
+        "byte_sha256": "47793a30acb0bb441062baa9f09eafbec20841227fa30b83fcef93ac38b27e10",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "015_后口袋_3.jpg",
+      "source_path": "01_prepare/raw/1124413008/015_后口袋_3.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [
+        "rear_pocket_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S15",
+        "input_integrity": "passed",
+        "byte_sha256": "e98b783acd76e54b416a3e5e0d2f6517d56ae9915a6f1f3fe2fc5c14ecaa54aa",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "016_精密车线.jpg",
+      "source_path": "01_prepare/raw/1124413008/016_精密车线.jpg",
+      "imageRole": "scene",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S16",
+        "input_integrity": "passed",
+        "byte_sha256": "3834562f312ea59d609fd180f72f1e326e112f8270834c9f6ea1bd669e3ef242",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "017_腰头.jpg",
+      "source_path": "01_prepare/raw/1124413008/017_腰头.jpg",
+      "imageRole": "hero",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 3840,
+      "height": 5760,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S17",
+        "input_integrity": "passed",
+        "byte_sha256": "bbc66d7027d70a5ce57bb35a87e525981a7b4b12cd0ce77bf456a49273510713",
+        "pixel_size": [
+          3840,
+          5760
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "018_腰头_1.jpg",
+      "source_path": "01_prepare/raw/1124413008/018_腰头_1.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "drawstring_detail"
+      ],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S18",
+        "input_integrity": "passed",
+        "byte_sha256": "eac6408201090abba902b71ff6a64e61ce3716f62d6399c14cee375f5c0d6116",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "019_裤脚.jpg",
+      "source_path": "01_prepare/raw/1124413008/019_裤脚.jpg",
+      "imageRole": "side",
+      "filename_semantic_tags": [],
+      "width": 5760,
+      "height": 3840,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": null,
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S19",
+        "input_integrity": "passed",
+        "byte_sha256": "3d1dea8df93d5ed2ab35df830af0c45ab6a94caf3d21f255b9e16c4c3fdb2d00",
+        "pixel_size": [
+          5760,
+          3840
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    },
+    {
+      "sku": "1124413008",
+      "source_filename": "020_面料质感.jpg",
+      "source_path": "01_prepare/raw/1124413008/020_面料质感.jpg",
+      "imageRole": "detail",
+      "filename_semantic_tags": [
+        "outer_fabric_detail"
+      ],
+      "width": 4900,
+      "height": 3515,
+      "subject_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "detail_bbox": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "confidence": 0.9,
+      "analysis_mode": "local_heuristic",
+      "local_candidate_evidence": {
+        "version": "local-candidate-evidence-v1",
+        "source_id": "S20",
+        "input_integrity": "passed",
+        "byte_sha256": "f4c344dbcfb496b75333b4cea7eb5966075483f4cc74b708ec4211a93fd3fb5d",
+        "pixel_size": [
+          4900,
+          3515
+        ],
+        "resolution_adequate": null,
+        "duplicate_of": null,
+        "filename_group_match": null,
+        "has_alpha": false,
+        "transparent_fraction": 0.0,
+        "background_risk": "low",
+        "local_hard_rejections": []
+      }
+    }
+  ]
+}

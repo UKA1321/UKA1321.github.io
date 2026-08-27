@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": 2,
+      "template_filename": "产品主图二合一正面.jpg",
+      "smart_layer_name": "产品主图二合一正面",
+      "output_filename": "产品主图二合一正面.jpg",
+      "url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图二合一正面.jpg",
+      "path": "01_prepare/crop_template_pack/产品主图二合一正面.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 3,
+      "template_filename": "产品主图反面.jpg",
+      "smart_layer_name": "产品主图反面",
+      "output_filename": "产品主图反面.jpg",
+      "url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图反面.jpg",
+      "path": "01_prepare/crop_template_pack/产品主图反面.jpg",
+      "match_status": "pending"
+    },
+    {
+      "id": 4,
+      "template_filename": "产品主图正面.png",
+      "smart_layer_name": "产品主图正面",
+      "output_filename": "产品主图正面.png",
+      "url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/产品主图正面.png",
+      "path": "01_prepare/crop_template_pack/产品主图正面.png",
+      "match_status": "pending"
+    },
+    {
+      "id": 5,
+      "template_filename": "侧口袋.png",
+      "smart_layer_name": "侧口袋",
+      "output_filename": "侧口袋.png",
+      "url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/侧口袋.png",
+      "path": "01_prepare/crop_template_pack/侧口袋.png",
+      "match_status": "pending"
+    },
+    {
+      "id": 6,
+      "template_filename": "后口袋.jpg",
+      "smart_layer_name": "后口袋",
+      "output_filename": "后口袋.jpg",
+      "url": "/storage/jobs/job_7a0c092162/01_prepare/crop_template_pack/后口袋.jpg",
+      "path": "01_prepare/crop_template_pack/后口袋.jpg",
+      "match_status": "pending"
+    }
+  ],
+  "recipe_count": 5,
+  "import_summary": {
+    "mode": "auto_crop_spec",
+    "recipe_count": 5,
+    "warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "job_id": "job_7a0c092162",
+  "api_used": true,
+  "json_files": 22,
+  "asset_files": 134,
+  "snapshot_root": "demo-snapshot/job_7a0c092162",
+  "profile": {
+    "id": "job_7a0c092162",
+    "display_name": "童沙2合1尖刀-尖刀童沙",
+    "skus": [
+      "1124413001",
+      "1124413007",
+      "1124413008"
+    ],
+    "crop_item_count": 15,
+    "render_image_count": 15,
+    "crop_template_count": 5
+  }
+}

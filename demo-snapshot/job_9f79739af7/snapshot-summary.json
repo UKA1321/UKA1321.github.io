@@ -1,0 +1,20 @@
+{
+  "job_id": "job_9f79739af7",
+  "api_used": true,
+  "json_files": 22,
+  "asset_files": 108,
+  "snapshot_root": "demo-snapshot/job_9f79739af7",
+  "profile": {
+    "id": "job_9f79739af7",
+    "display_name": "男沙5.5寸2合1尖刀-尖刀5寸",
+    "skus": [
+      "1126401479",
+      "1126401492",
+      "1126401495",
+      "1126401500"
+    ],
+    "crop_item_count": 32,
+    "render_image_count": 20,
+    "crop_template_count": 8
+  }
+}

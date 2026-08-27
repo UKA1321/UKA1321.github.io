@@ -1,0 +1,31 @@
+{
+  "version": "snapshot-manifest-v1",
+  "default_job_id": "job_9f79739af7",
+  "jobs": [
+    {
+      "id": "job_9f79739af7",
+      "display_name": "男沙5.5寸2合1尖刀-尖刀5寸",
+      "skus": [
+        "1126401479",
+        "1126401492",
+        "1126401495",
+        "1126401500"
+      ],
+      "crop_item_count": 32,
+      "render_image_count": 20,
+      "crop_template_count": 8
+    },
+    {
+      "id": "job_7a0c092162",
+      "display_name": "童沙2合1尖刀-尖刀童沙",
+      "skus": [
+        "1124413001",
+        "1124413007",
+        "1124413008"
+      ],
+      "crop_item_count": 15,
+      "render_image_count": 15,
+      "crop_template_count": 5
+    }
+  ]
+}

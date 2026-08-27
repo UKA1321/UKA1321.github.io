@@ -1,0 +1,96 @@
+{
+  "template_id": "demo_psd_template",
+  "input_stage": "cropped",
+  "mapping": [
+    {
+      "smart_object_layer": "产品主图二合一正面",
+      "source_filename": "1124413001/产品主图二合一正面.png",
+      "export_filename": "产品主图二合一正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1124413001/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1124413001/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1124413001/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "后口袋",
+      "source_filename": "1124413001/后口袋.jpg",
+      "export_filename": "后口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图二合一正面",
+      "source_filename": "1124413007/产品主图二合一正面.png",
+      "export_filename": "产品主图二合一正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1124413007/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1124413007/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1124413007/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "后口袋",
+      "source_filename": "1124413007/后口袋.jpg",
+      "export_filename": "后口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图二合一正面",
+      "source_filename": "1124413008/产品主图二合一正面.png",
+      "export_filename": "产品主图二合一正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图反面",
+      "source_filename": "1124413008/产品主图反面.png",
+      "export_filename": "产品主图反面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "产品主图正面",
+      "source_filename": "1124413008/产品主图正面.png",
+      "export_filename": "产品主图正面_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "侧口袋",
+      "source_filename": "1124413008/侧口袋.jpg",
+      "export_filename": "侧口袋_render.jpg",
+      "template_profile_id": null
+    },
+    {
+      "smart_object_layer": "后口袋",
+      "source_filename": "1124413008/后口袋.jpg",
+      "export_filename": "后口袋_render.jpg",
+      "template_profile_id": null
+    }
+  ]
+}
